@@ -1,0 +1,52 @@
+title = "Системы ИИ Лабораторная №3"
+description = "Наивный байесовский классификатор"
+# base-url = "https://example.com"
+# Try the bundled themes:
+theme = "calepin"
+# theme = "academic"
+
+pdf = true
+default-language = "ru"
+
+# search = "pagefind"
+
+llms = false
+robots = false
+
+# Uncomment to generate web feeds after setting base-url.
+# feeds = true
+
+[languages.ru]
+label = "Русский"
+content-dir = "."
+
+
+# [[menus.main]]
+# target = "about.typ"
+# label = "About"
+#
+# [[menus.main]]
+# target = "blog.typ"
+# label = "Blog"
+
+# [[menus.social]]
+# target = "https://scholar.google.com/citations?user=RKN66-kAAAAJ&hl"
+# label = "{icon:simple-icons:googlescholar}"
+# aria-label = "Google Scholar"
+
+[[menus.social]]
+target = "https://github.com/Daniil-Chovgan/SAI_Lab_3"
+label = "{icon:github}"
+aria-label = "GitHub"
+
+# [footer]
+
+# [[footer.item]]
+# target = "https://vincentarelbundock.github.io/calepin"
+# label = "Made with Calepin"
+
+[sidebar]
+fold = true
+#
+# [[sidebar.section.item]]
+# target = "index.typ"
