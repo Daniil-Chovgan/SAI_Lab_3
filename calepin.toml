@@ -16,6 +16,9 @@ robots = false
 # Uncomment to generate web feeds after setting base-url.
 # feeds = true
 
+[executables]
+python = "../../../.venv/bin/python"
+
 [languages.ru]
 label = "Русский"
 content-dir = "."
